@@ -1,0 +1,8 @@
+{
+  "name": "cnit371-devops-project",
+  "version": "1.0.0",
+  "description": "CNIT 371 automated CI/CD pipeline",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
